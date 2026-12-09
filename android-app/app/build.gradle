@@ -1,0 +1,53 @@
+apply plugin: "com.android.application"
+
+android {
+    namespace "id.thepresident.app"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "id.thepresident.app"
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+
+    sourceSets {
+        main {
+            assets.srcDirs = ["$buildDir/generated/webassets"]
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+            versionNameSuffix "-debug"
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+            outputFileName = "THE-PRESIDENT-${variant.name}.apk"
+        }
+    }
+}
+
+tasks.register("syncWebAssets", Copy) {
+    from(rootProject.projectDir.parentFile) {
+        include "index.html", "styles.css", "script.js", "expansion.js", "event-engine.js"
+        include "pwa.js", "sw.js", "manifest.webmanifest", "icon.svg"
+    }
+    into "$buildDir/generated/webassets/www"
+}
+
+tasks.named("preBuild").configure {
+    dependsOn("syncWebAssets")
+}

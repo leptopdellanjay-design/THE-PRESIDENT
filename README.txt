@@ -17,6 +17,14 @@ nasional sebelum melanjutkan bulan; karakter di luar jabatan tersebut dapat mela
 kehidupan tanpa dipaksa mengambil keputusan pemerintahan. Progres otomatis disimpan di
 penyimpanan lokal browser; gunakan menu Simpan atau Pengaturan untuk mengelolanya.
 
+Aplikasi Android:
+Project pembungkus Android ada di android-app/. APK debug dibangun dengan Gradle task
+assembleDebug dan disimpan di android-app/app/build/outputs/apk/debug/THE-PRESIDENT-debug.apk.
+APK menjalankan aset lokal yang dibundel, sehingga gameplay inti tetap bisa digunakan
+tanpa internet. Progres tersimpan di penyimpanan aplikasi pada perangkat. APK debug
+ditandatangani otomatis untuk pengujian dan perlu dipasang melalui Android; untuk
+distribusi Play Store dibutuhkan build release dengan kunci tanda tangan milik penerbit.
+
 Fitur prototipe:
 - Layar pembuatan identitas berdiri sendiri sebelum menu utama; pemain masuk ke game
   setelah profil tersimpan, sementara simpanan yang sudah memiliki profil langsung dibuka.

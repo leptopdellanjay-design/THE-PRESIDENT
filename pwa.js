@@ -14,6 +14,9 @@
       statusDetail.textContent = navigator.onLine
         ? "Tersambung. Perangkat ini dapat membuka aplikasi secara mandiri."
         : "Mode offline aktif. Progres lokal tetap dapat digunakan.";
+    } else if (location.protocol === "file:") {
+      statusText.textContent = "Aplikasi Android siap digunakan";
+      statusDetail.textContent = "Game dan progres tersimpan di perangkat; aplikasi dapat dibuka tanpa internet.";
     } else if (navigator.onLine) {
       statusText.textContent = "Siap digunakan sebagai aplikasi";
       statusDetail.textContent = "Gunakan tombol Pasang aplikasi saat tersedia.";
@@ -62,7 +65,10 @@
   const settingsObserver = new MutationObserver(() => updateSettingsStatus());
   settingsObserver.observe(document.documentElement, { childList: true, subtree: true });
 
-  if ("serviceWorker" in navigator) {
+  const supportsServiceWorker = "serviceWorker" in navigator
+    && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1");
+
+  if (supportsServiceWorker) {
     window.addEventListener("load", () => {
       navigator.serviceWorker.register("./sw.js")
         .then(registration => {
