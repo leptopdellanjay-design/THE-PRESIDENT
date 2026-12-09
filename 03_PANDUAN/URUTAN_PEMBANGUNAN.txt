@@ -1,0 +1,106 @@
+URUTAN PEMBANGUNAN PROTOTIPE
+
+TAHAP 1 — Fondasi
+Siapkan proyek THE PRESIDENT, MASTER_PROMPT, GAME_DESIGN_DOCUMENT, dan data simulasi.
+Hasil awal harus berupa prototipe interaktif, bukan sekadar konsep atau gambar.
+
+TAHAP 2 — Prototipe gameplay
+Bangun satu layar dashboard yang menampilkan indikator nasional, berita/peristiwa,
+pilihan keputusan, dan tombol lanjutkan waktu.
+
+TAHAP 3 — Simulasi konsekuensi
+Pastikan setiap pilihan mengubah indikator dan memicu respons aktor. Gunakan aturan
+sederhana yang konsisten. Jangan menampilkan perubahan angka secara acak tanpa sebab.
+
+TAHAP 4 — Sistem politik
+Tambahkan kabinet, DPR, partai koalisi, oposisi, negosiasi, dan dukungan parlemen.
+
+TAHAP 5 — Sistem masyarakat
+Tambahkan aspirasi warga, demonstrasi, petisi, kelompok kepentingan, dan respons publik.
+
+TAHAP 6 — Ekonomi dan diplomasi
+Tambahkan APBN, pajak, utang, investasi, perdagangan, dan hubungan luar negeri.
+
+TAHAP 7 — Penyimpanan dan pengujian
+Uji apakah progres tersimpan, keputusan berpengaruh, waktu berjalan, dan setiap tombol
+berfungsi. Perbaiki fitur yang tidak bekerja sebelum menambah fitur baru.
+
+CATATAN PENTING
+Jangan menghabiskan kredit untuk membangun seluruh game sekaligus. Minta AI membuat
+fitur secara bertahap, mulai dari prototipe yang benar-benar dapat dimainkan.
+
+STATUS IMPLEMENTASI PADA PROYEK INI
+Tahap 1–3: Selesai. Dashboard, keputusan, konsekuensi, berita, dan progres waktu tersedia.
+Tahap 4: Selesai untuk prototipe. Kabinet dapat dievaluasi, negosiasi DPR memengaruhi
+dukungan, dan komposisi koalisi/oposisi mengikuti indikator parlemen.
+Tahap 5: Selesai untuk prototipe. Sentimen kelompok, petisi, dialog publik, risiko
+demonstrasi, dan peristiwa sosial mengikuti kondisi simulasi.
+Tahap 6: Selesai untuk prototipe. APBN, pajak, utang, investor, perdagangan, serta
+hubungan mitra luar negeri berubah berdasarkan aksi dan keputusan.
+Tahap 7: Selesai untuk prototipe. Progres, aksi bulanan, keputusan, dan pergantian waktu
+diuji pada browser, termasuk penyimpanan setelah muat ulang, tombol, reset, dan tampilan
+ponsel.
+
+PEMBARUAN PERJALANAN HIDUP DAN KARIER
+Tahap 8: Selesai untuk prototipe. Layar pembuatan identitas terpisah dari menu utama;
+pemain mengisi empat data identitas, lalu masuk ke Beranda setelah menyimpan. Simpanan
+dengan profil langsung membuka game. Tanggal lahir menentukan bulan/tahun mulai saat usia
+18. Pemain memilih pendidikan, kampus, jurusan, beasiswa, kegiatan akademik, dan kelulusan.
+Tahap 9: Selesai untuk prototipe. Jalur politik, ASN, TNI, dan profesional memiliki
+seleksi/kemajuan; visi wajib disertakan untuk pencalonan atau promosi yang tersedia.
+Tahap 10: Selesai untuk prototipe. Inovasi/program memiliki sasaran, lembaga, anggaran,
+sumber pendanaan, batas kewenangan, risiko, serta evaluasi dampak terhadap indikator.
+Tahap 11: Selesai untuk prototipe. Penghasilan, gaya hidup, aset, utang, fasilitas jabatan,
+pelaporan kekayaan, berita, dan penyimpanan terintegrasi.
+Tahap 12: Selesai untuk prototipe. Kondisi keluarga dan dukungan orang tua diacak,
+kontribusi UKT orang tua dihitung, KIP-K dan beasiswa memiliki syarat, bantuan rutin berhenti
+saat pemain bekerja, dan bantuan satu kali kepada orang tua memengaruhi saldo serta kondisi
+keluarga.
+
+PEMBARUAN DASHBOARD DAN PERGANTIAN GENERASI
+Tahap 13: Selesai untuk prototipe. Beranda menampilkan status karakter, menu dasar memuat
+kehidupan, keluarga, keuangan, properti, kalender, berita, peta, aktivitas, serta pengaturan.
+Menu pemerintahan disesuaikan dengan jabatan dan keputusan Presiden tidak dipaksakan pada
+karakter non-Presiden.
+Tahap 14: Selesai untuk prototipe. Anak memiliki perkembangan usia, kesehatan, pendidikan,
+dan karier NPC; risiko kematian simulasi mulai berlaku setelah usia 75. Penerus dipilih
+ketika ada beberapa anak, menjadi otomatis untuk anak tunggal, dan tanpa anak permainan
+berakhir. Saldo, aset, usaha, dan utang dibagi rata; jabatan orang tua tidak diwariskan.
+Penerus mencatat orang tua telah wafat dan tidak dapat mengirim bantuan kepada mereka.
+Tahap 15: Selesai untuk prototipe. Mesin peristiwa kehidupan memilih skenario sesuai konteks
+karakter, menyimpan riwayat, memberi jeda pengulangan, dan menghubungkan keputusan dengan
+konsekuensi tertunda atau rantai audit/mentor. Minimal dua peristiwa bulanan meminta
+keputusan satu per satu. Teman dan NPC berkembang mandiri; relasi dapat berlanjut ke
+pernikahan dan upaya memiliki anak secara acak, dengan kelahiran otomatis setelah simulasi
+kehamilan sekitar sembilan bulan. Menu mobile dapat digeser dan notifikasi sistem tampil
+di atas konten.
+
+VALIDASI PEMBARUAN
+Alur profil, kelulusan pendidikan, transaksi aset, pinjaman dan cicilan, draf serta dampak
+program, LHKPN, simpan/muat, sumber hukum, dan lebar tampilan ponsel telah diuji di browser.
+Uji pembaruan juga memeriksa tanggal lahir 8 September 2005 (mulai September 2023), profil
+keluarga acak, KIP-K, penghentian dukungan setelah usaha dimulai, bantuan satu kali per bulan,
+dengan migrasi data simpanan lama. Navigasi dasar dan kewenangan menu pemerintahan, risiko
+kematian, penerus tunggal/ganda/di bawah umur/tanpa anak, dan pembagian harta/utang juga diuji.
+Layar identitas diuji terpisah, termasuk transisi ke Beranda,
+muat ulang simpanan berprofil, dan tampilan ponsel tanpa menu utama sebelum pembuatan profil.
+Mesin peristiwa diuji selama 36 bulan melalui fase mahasiswa, pekerja, pejabat daerah, dan
+Presiden; pengujian memeriksa antrean bulanan, konteks jabatan, jeda pengulangan, rantai
+pemeriksaan dokumen, konsekuensi tertunda, perkembangan teman, dan variasi keputusan
+nasional. Alur hubungan diuji dari pendekatan dan lamaran hingga percobaan memiliki anak
+serta kelahiran otomatis, tanpa formulir tanggal lahir anak.
+
+RUJUKAN DAN BATASAN HUKUM
+Menu Masa jabatan & hukum menautkan sumber resmi BPK/JDIH: UU 20/2023 tentang ASN,
+UU 3/2025 tentang perubahan UU TNI, UU 7/2017 tentang Pemilu, dan Putusan MK
+90/PUU-XXI/2023. Rujukan ini digunakan untuk konteks persyaratan tertentu, bukan untuk
+mengklaim seluruh mekanik telah menjadi simulasi hukum yang lengkap.
+FAQ KIP Kuliah resmi menyebut bantuan biaya hidup Rp800.000–Rp1.400.000 per bulan sesuai
+wilayah; prototipe memakai perkiraan Rp1.100.000 dan tidak memetakan tarif resmi tiap daerah.
+Masa tugas, ambang seleksi, usia pensiun TNI, kompensasi, dan fasilitas yang tidak
+dijabarkan secara khusus tetap merupakan abstraksi permainan. Ketentuan jabatan fungsional
+ASN juga dapat berbeda menurut peraturan masing-masing.
+
+Implementasi di folder ini menggunakan HTML, CSS, dan JavaScript tanpa server/backend.
+Semua angka, nama aktor, kursi, dan hubungan negara adalah data fiktif untuk prototipe.
+Tahap "selesai" di atas tidak berarti simulasi lengkap atau memakai data resmi.

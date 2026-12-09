@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE PRESIDENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="identity-screen" id="identityScreen" aria-labelledby="identityScreenTitle" hidden style="display:none">
+    <div class="identity-screen-shell">
+      <header class="identity-screen-brand">
+        <div class="brand-mark" aria-hidden="true"><span></span></div>
+        <div><strong>THE PRESIDENT</strong><small>SIMULASI KEHIDUPAN • KARIER • PEMERINTAHAN</small></div>
+      </header>
+      <main class="identity-screen-main">
+        <section class="identity-screen-copy">
+          <span class="eyebrow">AWAL PERJALANANMU</span>
+          <h1 id="identityScreenTitle">Bangun kehidupanmu, lalu tentukan arah masa depan.</h1>
+          <p>Buat identitas pemain terlebih dahulu. Setelah selesai, kamu akan masuk ke menu utama untuk melanjutkan perjalanan.</p>
+          <div class="identity-screen-points">
+            <div><strong>01</strong><span>Lengkapi empat data identitas</span></div>
+            <div><strong>02</strong><span>Mulai bermain saat berusia 18 tahun</span></div>
+            <div><strong>03</strong><span>Temukan latar keluarga yang diacak sistem</span></div>
+          </div>
+        </section>
+        <div class="identity-form-wrap">
+          <div id="identityForm"></div>
+        </div>
+      </main>
+      <footer class="identity-screen-footer">PROFIL PEMAIN DISIMPAN DI PERANGKAT INI • DATA KELUARGA DAN KEUANGAN ADALAH SIMULASI</footer>
+    </div>
+  </section>
+
+  <section class="succession-screen" id="successionScreen" hidden aria-labelledby="successionTitle">
+    <div class="succession-shell" id="successionContent"></div>
+  </section>
+
+  <div class="app-shell" id="appShell" hidden style="display:none">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span></span></div>
+        <div>
+          <strong>THE PRESIDENT</strong>
+          <small>RI • Satu bangsa</small>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button class="nav-item active" data-view="home">
+          <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v11h14V9M9 20v-6h6v6"/></svg>
+          <span>Beranda</span>
+        </button>
+        <button class="nav-item" data-view="life">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v4M17 6h4"/></svg>
+          <span>Profil &amp; Karier</span>
+        </button>
+        <button class="nav-item" data-view="family">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M15 15a5 5 0 0 1 6 5"/></svg>
+          <span>Keluarga</span>
+        </button>
+        <button class="nav-item" data-view="finance">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+          <span>Keuangan</span>
+        </button>
+        <button class="nav-item" data-view="phone">
+          <svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 5h4M10 18.5h4"/></svg>
+          <span>Ponsel</span>
+        </button>
+        <button class="nav-item" data-view="property">
+          <svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-6h6v6"/></svg>
+          <span>Properti</span>
+        </button>
+        <button class="nav-item" data-view="calendar">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>
+          <span>Kalender</span>
+        </button>
+        <button class="nav-item" data-view="news">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>
+          <span>Berita</span>
+        </button>
+        <button class="nav-item" data-view="map">
+          <svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>
+          <span>Peta Indonesia</span>
+        </button>
+        <button class="nav-item" data-view="activities">
+          <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>
+          <span>Aktivitas</span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.7Z"/></svg>
+          <span>Pengaturan</span>
+        </button>
+        <span class="nav-divider" data-government-nav hidden></span>
+        <button class="nav-item contextual-nav" data-view="national" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10.5V20h13v-9.5M9 20v-6h6v6"/></svg>
+          <span>Dashboard pemerintahan</span>
+        </button>
+        <button class="nav-item contextual-nav" data-view="cabinet" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><path d="M4 20v-9h16v9M7 11V7h10v4M9 15h6M12 11v9"/></svg>
+          <span>Kabinet</span>
+        </button>
+        <button class="nav-item contextual-nav" data-view="parliament" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><path d="M3 18h18M5 18v-6h14v6M7 12V8h10v4M4 8h16M12 4v4"/></svg>
+          <span>Parlemen</span>
+        </button>
+        <button class="nav-item contextual-nav" data-view="economy" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><path d="M4 19V9m5 10V5m5 14v-7m5 7V3"/></svg>
+          <span>Ekonomi negara</span>
+        </button>
+        <button class="nav-item contextual-nav" data-view="society" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 2.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Masyarakat</span>
+        </button>
+        <button class="nav-item contextual-nav" data-view="diplomacy" data-government-nav hidden>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+          <span>Diplomasi</span>
+        </button>
+      </nav>
+
+      <nav class="mobile-primary-nav" aria-label="Navigasi cepat">
+        <button class="nav-item active" data-view="home">
+          <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v11h14V9M9 20v-6h6v6"/></svg>
+          <span>Beranda</span>
+        </button>
+        <button class="nav-item" data-view="life">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+          <span>Karier</span>
+        </button>
+        <button class="nav-item" data-view="family">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M15 15a5 5 0 0 1 6 5"/></svg>
+          <span>Keluarga</span>
+        </button>
+        <button class="nav-item" data-view="finance">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+          <span>Keuangan</span>
+        </button>
+        <button class="nav-item mobile-menu-trigger" id="mobileMenuButton" type="button" aria-expanded="false" aria-controls="mobileMenuPanel">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+          <span>Menu</span>
+        </button>
+      </nav>
+      <nav class="mobile-menu-panel" id="mobileMenuPanel" aria-label="Menu lainnya"></nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" id="saveButton">
+          <svg viewBox="0 0 24 24"><path d="M5 3h12l3 3v15H4V3h1Zm3 0v6h8V3M8 21v-7h8v7"/></svg>
+          <span>Simpan</span>
+        </button>
+        <button class="nav-item" id="resetButton">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>
+          <span>Mulai Ulang</span>
+        </button>
+      </div>
+    </aside>
+    <button class="mobile-menu-backdrop" id="mobileMenuBackdrop" type="button" aria-label="Tutup menu lainnya" hidden></button>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="page-heading">
+          <p>Istana Negara • Republik Indonesia</p>
+          <h1 id="pageTitle">Beranda</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="date-block">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>
+            <div><small>Waktu simulasi</small><strong id="gameDate">APRIL 2027</strong></div>
+          </div>
+          <button class="primary-button" id="advanceTime">
+            Lanjutkan 1 bulan
+            <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="content-area" id="contentArea">
+        <section class="dashboard-view active" data-content="home">
+          <div id="homeDashboard"></div>
+        </section>
+
+        <section class="dashboard-view" data-content="life">
+          <div id="lifeExpansion"></div>
+        </section>
+
+        <section class="dashboard-view" data-content="family"><div id="familyExpansion"></div></section>
+        <section class="dashboard-view" data-content="finance"><div id="financeExpansion"></div></section>
+        <section class="dashboard-view" data-content="phone"><div id="phoneExpansion"></div></section>
+        <section class="dashboard-view" data-content="property"><div id="propertyExpansion"></div></section>
+        <section class="dashboard-view" data-content="calendar"><div id="calendarExpansion"></div></section>
+        <section class="dashboard-view" data-content="news"><div id="newsExpansion"></div></section>
+        <section class="dashboard-view" data-content="map"><div id="mapExpansion"></div></section>
+        <section class="dashboard-view" data-content="activities"><div id="activitiesExpansion"></div></section>
+        <section class="dashboard-view" data-content="settings"><div id="settingsExpansion"></div></section>
+
+        <section class="dashboard-view" data-content="national">
+          <div class="dashboard-grid">
+            <div class="left-column">
+              <section class="national-status">
+                <div class="section-heading">
+                  <div>
+                    <span class="eyebrow">STATUS NASIONAL</span>
+                    <h2>Indonesia dalam Keseimbangan</h2>
+                  </div>
+                  <span class="status-badge">STABIL</span>
+                </div>
+                <div class="indicators-grid">
+                  <article class="indicator-card" data-key="public">
+                    <div class="indicator-top">
+                      <span>Kepuasan Publik</span>
+                      <span class="trend" id="publicTrend">0%</span>
+                    </div>
+                    <strong id="publicValue">62</strong><em>%</em>
+                    <div class="progress-track"><span id="publicBar" style="width:62%"></span></div>
+                  </article>
+                  <article class="indicator-card" data-key="political">
+                    <div class="indicator-top">
+                      <span>Stabilitas Politik</span>
+                      <span class="trend" id="politicalTrend">0</span>
+                    </div>
+                    <strong id="politicalValue">70</strong><em>POIN</em>
+                    <div class="progress-track"><span id="politicalBar" style="width:70%"></span></div>
+                  </article>
+                  <article class="indicator-card" data-key="economy">
+                    <div class="indicator-top">
+                      <span>Pertumbuhan Ekonomi</span>
+                      <span class="trend" id="economyTrend">0%</span>
+                    </div>
+                    <strong id="economyValue">5,0</strong><em>%</em>
+                    <div class="progress-track"><span id="economyBar" style="width:50%"></span></div>
+                  </article>
+                  <article class="indicator-card" data-key="parliament">
+                    <div class="indicator-top">
+                      <span>Dukungan Parlemen</span>
+                      <span class="trend" id="parliamentTrend">0%</span>
+                    </div>
+                    <strong id="parliamentValue">55</strong><em>%</em>
+                    <div class="progress-track"><span id="parliamentBar" style="width:55%"></span></div>
+                  </article>
+                  <article class="indicator-card" data-key="inflation">
+                    <div class="indicator-top">
+                      <span>Inflasi</span>
+                      <span class="trend" id="inflationTrend">0%</span>
+                    </div>
+                    <strong id="inflationValue">3,2</strong><em>%</em>
+                    <div class="progress-track"><span id="inflationBar" style="width:32%"></span></div>
+                  </article>
+                </div>
+                <p class="simulation-note">DATA SIMULASI FIKTIF • Bukan data resmi</p>
+              </section>
+
+              <section class="news-section">
+                <div class="section-heading compact">
+                  <div>
+                    <span class="eyebrow">DINAMIKA NEGARA</span>
+                    <h2>Berita &amp; Peristiwa</h2>
+                  </div>
+                  <button class="text-button" id="openBriefing">Lihat laporan lengkap <span>→</span></button>
+                </div>
+                <div class="news-list" id="newsList"></div>
+              </section>
+            </div>
+
+            <aside class="right-column">
+              <section class="decision-card">
+                <div class="decision-header">
+                  <span class="eyebrow">KEPUTUSAN AKTIF</span>
+                  <span class="urgent-label" id="decisionCategory">SOSIAL</span>
+                </div>
+                <div class="decision-image">
+                  <div class="map-markers"><i class="marker m1"></i><i class="marker m2"></i><i class="marker m3"></i></div>
+                  <span>JAKARTA • ISTANA NEGARA</span>
+                </div>
+                <h3 id="decisionTitle">Tuntutan harga kebutuhan pokok</h3>
+                <p id="decisionDescription">Sejumlah kelompok warga meminta pemerintah mengendalikan kenaikan harga pangan.</p>
+                <div class="decision-options" id="decisionOptions"></div>
+                <p class="decision-feedback" id="decisionFeedback" aria-live="polite"></p>
+              </section>
+
+              <section class="support-card">
+                <div class="section-heading compact">
+                  <div><span class="eyebrow">DUKUNGAN NASIONAL</span><h2>Koalisi Pemerintah</h2></div>
+                  <strong id="coalitionValue">55%</strong>
+                </div>
+                <div class="coalition-bar" id="coalitionBar">
+                  <span class="coalition govt" style="width:55%"></span>
+                  <span class="coalition swing" style="width:15%"></span>
+                  <span class="coalition opposition" style="width:30%"></span>
+                </div>
+                <div class="coalition-legend">
+                  <span><i class="govt-dot"></i>Pemerintah <b id="govtSeats">290 kursi</b></span>
+                  <span><i class="swing-dot"></i>Fluktuatif <b id="swingSeats">82 kursi</b></span>
+                  <span><i class="opposition-dot"></i>Oposisi <b id="oppositionSeats">198 kursi</b></span>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section class="dashboard-view" data-content="cabinet">
+          <div class="module-header"><div><span class="eyebrow">EKSEKUTIF</span><h2>Kabinet Presidensial</h2></div><button class="secondary-button" id="cabinetMeeting" data-action-id="cabinet">Panggil rapat kabinet</button></div>
+          <div class="cabinet-grid" id="cabinetGrid"></div>
+        </section>
+
+        <section class="dashboard-view" data-content="parliament">
+          <div class="module-header"><div><span class="eyebrow">LEGISLATIF</span><h2>Komposisi &amp; Agenda DPR RI</h2></div><button class="secondary-button" id="consultationButton" data-action-id="parliament">Buka konsultasi lintas fraksi</button></div>
+          <div class="module-grid">
+            <article class="data-panel parliament-panel"><h3>Komposisi koalisi <span class="simulation-label">580 KURSI DPR RI</span></h3><div class="seat-chart" id="seatChart"></div><p class="panel-caption">Hasil kursi Pemilu 2024 menjadi dasar simulasi awal; koalisi dalam game adalah skenario.</p></article>
+            <article class="data-panel"><h3>Agenda aktif</h3><div class="agenda-list" id="agendaList"></div></article>
+            <article class="data-panel"><h3>Peserta Pemilu 2024 <span class="simulation-label">18 PARTAI</span></h3><div class="party-roster" id="partyRoster"></div><p class="panel-caption">Data kursi nasional: 580 kursi DPR RI. Kursi dapil lokal tidak ditampilkan; simulasi pemilu berikut memakai ambang 4% dan Sainte-Laguë secara agregat.</p></article>
+            <article class="data-panel"><h3>Pembahasan rancangan <span class="simulation-label">SIMULASI</span></h3><p class="panel-caption" id="parliamentDutyNote"></p><div class="bill-list" id="billList"></div>
+              <form class="bill-proposal-form" id="billProposalForm" hidden>
+                <h4>Usulkan rancangan</h4>
+                <label>Judul rancangan<input name="title" minlength="8" maxlength="100" required placeholder="Tuliskan pokok pengaturan yang diusulkan"></label>
+                <label>Bidang pembahasan<select name="commission"><option>Komisi I</option><option>Komisi II</option><option>Komisi III</option><option>Komisi IV</option><option>Komisi V</option><option>Komisi VI</option><option>Komisi VII</option><option>Komisi VIII</option><option>Komisi IX</option><option>Komisi X</option><option>Badan Legislasi</option></select></label>
+                <button class="secondary-button" type="submit" data-action-id="parliament">Catat usulan</button>
+              </form>
+            </article>
+          </div>
+        </section>
+
+        <section class="dashboard-view" data-content="economy">
+          <div class="module-header"><div><span class="eyebrow">KEUANGAN NEGARA</span><h2>APBN &amp; Ekonomi Nasional</h2></div><button class="secondary-button" id="budgetReview" data-action-id="economy">Tinjau prioritas anggaran</button></div>
+          <div class="economy-layout">
+            <article class="data-panel chart-panel"><h3>Proyeksi pertumbuhan ekonomi 12 bulan</h3><p class="panel-caption">Proyeksi simulasi mengikuti pertumbuhan dan kepercayaan investor.</p><canvas id="economyChart" width="800" height="280" aria-label="Grafik proyeksi pertumbuhan ekonomi"></canvas></article>
+            <article class="data-panel budget-panel"><h3>Ringkasan APBN <span class="simulation-label">SIMULASI</span></h3><div id="budgetRows"></div><button class="secondary-button budget-action" id="taxReform" data-action-id="economy">Perkuat administrasi pajak</button></article>
+          </div>
+        </section>
+
+        <section class="dashboard-view" data-content="society">
+          <div class="module-header"><div><span class="eyebrow">ASPIRASI PUBLIK</span><h2>Suara Masyarakat</h2></div><button class="secondary-button" id="townHall" data-action-id="society">Adakan dialog publik</button></div>
+          <div class="society-layout" id="societyLayout"></div>
+        </section>
+
+        <section class="dashboard-view" data-content="diplomacy">
+          <div class="module-header"><div><span class="eyebrow">HUBUNGAN INTERNASIONAL</span><h2>Diplomasi &amp; Kerja Sama</h2></div><button class="secondary-button" id="foreignMeeting" data-action-id="diplomacy">Terima delegasi luar negeri</button></div>
+          <div class="diplomacy-layout" id="diplomacyLayout"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <span class="eyebrow" id="modalEyebrow">LAPORAN NASIONAL</span>
+      <h2 id="modalTitle">Ringkasan Situasi</h2>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="expansion.js"></script>
+  <script src="event-engine.js"></script>
+</body>
+</html>

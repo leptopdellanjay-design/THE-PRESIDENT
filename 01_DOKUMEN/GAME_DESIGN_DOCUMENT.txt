@@ -1,0 +1,147 @@
+GAME DESIGN DOCUMENT — THE PRESIDENT
+
+1. Identitas
+Judul: THE PRESIDENT
+Genre: Life, career, and political strategy simulation
+Latar: Republik Indonesia (simulasi)
+Bahasa: Indonesia
+Mode: Single-player
+Gaya: Dashboard strategy simulator
+
+2. Peran pemain
+Pemain memulai perjalanan sebagai warga berusia 18 tahun, lalu memilih pendidikan dan
+jalur karier. Kehidupan dapat berkembang sebagai mahasiswa, pekerja, pengusaha, kader,
+ASN, anggota TNI, atau pejabat. Hanya jabatan yang relevan membuka menu dan kewenangan
+pemerintahan; keputusan nasional aktif bagi Presiden, bukan untuk semua karakter.
+
+2.1 Identitas dan kondisi awal
+Sebelum masuk ke menu utama, pemain melewati layar pembuatan identitas yang terpisah.
+Pemain mengisi nama, daerah asal, jenis kelamin, dan tanggal lahir; setelah menyimpan,
+game berpindah ke Beranda. Simpanan yang sudah memiliki profil langsung membuka menu utama.
+Simulasi dimulai pada bulan dan tahun ulang tahun ke-18. Sistem mengacak latar keluarga, pekerjaan orang tua,
+kondisi ekonomi, tempat tinggal, uang awal, serta dukungan bulanan dan kontribusi UKT.
+Jalur kuliah mencakup bantuan UKT orang tua, KIP-K simulasi, biaya mandiri, dan beasiswa
+prestasi. Bantuan bulanan orang tua berhenti ketika pemain mulai bekerja; pemain dapat
+mengirim bantuan keluarga satu kali per bulan dengan dampak pada saldo dan hubungan.
+
+2.2 Dashboard dan navigasi kontekstual
+Dashboard Beranda berubah mengikuti status pendidikan, pekerjaan, usaha, atau jabatan.
+Menu dasar mencakup profil/karier, keluarga, keuangan, properti, kalender, berita, peta
+wilayah simulasi, aktivitas, serta pengaturan/penyimpanan. Menu pemerintahan muncul menurut
+jenis jabatan dan membatasi akses kebijakan sesuai kewenangan. Perkembangan kehidupan,
+berita, aset, pendidikan, dan keluarga tetap dapat berjalan tanpa jabatan Presiden.
+Pada layar ponsel, navigasi bawah memprioritaskan Beranda, Karier, Keluarga, dan Keuangan;
+menu ringkas membuka seluruh modul lain tanpa perlu menggeser deretan tombol.
+Beranda mencatat gelar yang diperoleh dan menampilkan ilustrasi karakter menurut kelompok
+usia serta jalur karier. Promosi non-elektif mempertimbangkan rekam kinerja, kompetensi,
+pengalaman, kualifikasi, dan dua evaluasi baik berturut-turut untuk jenjang tertentu.
+Visi dan program kampanye hanya diminta bagi pencalonan kepala/wakil daerah dan Presiden/
+Wakil Presiden.
+
+Ponsel menyediakan rekening simulasi untuk setor, tarik, transfer kepada relasi, dan
+pembayaran aset. Aplikasi permainan taruhan hanya memakai mata uang game, dibatasi satu
+taruhan per bulan dan maksimal 5% kekayaan bersih; hasil dapat menang atau kalah. Tidak ada
+koneksi pembayaran atau uang sungguhan.
+
+2.3 Generator peristiwa dinamis
+Peristiwa kehidupan disusun dari kondisi karakter, termasuk pendidikan, pekerjaan, jabatan,
+keuangan, kesehatan, keluarga, relasi, kepribadian, lokasi, riwayat pilihan, dan keadaan
+dunia. Bank skenario membedakan percakapan, tawaran, krisis, rapat, permintaan, evaluasi,
+berita, dan tindak lanjut. Minimal dua peristiwa meminta keputusan setiap bulan dan
+ditampilkan satu per satu; jumlah dapat bertambah saat ada tekanan atau aktivitas khusus.
+Riwayat dan jeda skenario mengurangi pengulangan dekat, sementara variasi isi memakai
+tokoh, lokasi, dan konteks yang relevan.
+
+Pilihan dapat berdampak langsung, menjadwalkan konsekuensi berikutnya, atau membuka rantai
+peristiwa. Pemeriksaan administrasi dan evaluasi mentor merupakan contoh rantai yang dapat
+berkembang berdasarkan keputusan sebelumnya. Teman dan NPC memperbarui karier serta
+hubungan secara mandiri; kabar mereka dapat menjadi pemicu peristiwa baru.
+
+3. Lingkaran gameplay
+Baca informasi yang relevan -> pilih aktivitas kehidupan/karier atau keputusan pemerintahan
+sesuai jabatan -> sistem memperbarui pendidikan, relasi, keuangan, karier, atau indikator
+negara -> waktu berjalan -> muncul berita, peristiwa, dan kesempatan baru.
+
+4. Indikator utama
+- Kepuasan publik
+- Stabilitas politik
+- Dukungan parlemen
+- Pertumbuhan ekonomi
+- Inflasi
+- Pengangguran
+- Kemiskinan
+- Kesehatan fiskal
+- Kepercayaan investor
+- Hubungan internasional
+
+Nilai indikator pada prototipe adalah angka simulasi, bukan data resmi.
+
+5. Aktor simulasi
+Presiden, Wakil Presiden, menteri, fraksi DPR, partai koalisi, oposisi, pemerintah daerah,
+kelompok masyarakat, mahasiswa, buruh, pelaku usaha, media, dan mitra internasional.
+
+6. Jenis keputusan
+Kebijakan ekonomi, sosial, pendidikan, kesehatan, infrastruktur, hukum, birokrasi,
+lingkungan, keamanan, dan hubungan luar negeri.
+
+7. Prinsip realisme
+Presiden tidak dapat memerintah DPR, pengadilan, BPK, atau lembaga independen secara
+sepihak. Keputusan yang membutuhkan undang-undang, anggaran, persetujuan, atau proses
+hukum harus melalui mekanisme yang sesuai. Peristiwa politik harus memberi ruang
+negosiasi, penolakan, kompromi, dan konsekuensi.
+
+7.1 Partai, pemilu, dan pembahasan rancangan
+Daftar awal memuat 18 peserta Pemilu 2024 dan 580 kursi DPR RI hasil nasional untuk delapan
+partai yang mendapat kursi. Komposisi koalisi ditandai sebagai skenario game, bukan klaim
+resmi mengenai susunan pemerintah. Pemilu simulasi berikutnya berlangsung tiap lima tahun;
+alokasi kursi memakai ambang nasional 4% dan Sainte-Laguë untuk 580 kursi. Perhitungan
+agregat ini tidak meniru pembagian kursi per daerah pemilihan.
+
+Kader dapat membangun reputasi dan mengikuti pemilihan pimpinan internal secara acak setelah
+memenuhi syarat masa keanggotaan, reputasi, dan kompetensi. Pimpinan partai dapat memilih
+koalisi pemerintah, oposisi, atau belum menentukan sikap. Pencalonan tersedia melalui
+jalur seleksi/pemilu; visi dan program kerja wajib hanya untuk jabatan eksekutif terpilih
+yang ditentukan game.
+
+RUU simulasi dapat diusulkan anggota DPR atau pemerintah, lalu bergerak melalui pengumpulan
+masukan dan pembahasan. Anggota DPR dapat mendukung, menolak, atau meminta revisi; pemerintah
+hanya menyampaikan sikap dan tidak mengambil alih pemungutan suara DPR. Aktivitas NPC dapat
+mengubah dukungan dan tahap pembahasan. Tugas Presiden, kepala daerah, menteri, dan anggota
+DPR ditampilkan terpisah sesuai batas kewenangannya.
+
+8. Keluarga, relasi, dan pergantian generasi
+Teman, pasangan, dan kolega mempunyai pekerjaan, hubungan, dan perubahan kehidupan sendiri.
+Hubungan dapat dibangun melalui interaksi dan persetujuan NPC; pemain dapat melamar setelah
+hubungan cukup kuat. Hanya setelah menikah, pasangan dapat mencoba memiliki anak. Hasil
+setiap percobaan bulanan bersifat acak dan tidak dijamin; kehamilan simulasi berlangsung
+sekitar sembilan bulan, lalu tanggal lahir dan identitas anak dibuat otomatis.
+
+Data usia, pendidikan, kesehatan, kepribadian, hubungan, dan karier anak tersimpan serta
+diperbarui setiap bulan. Anak di bawah 18 tahun mengikuti tahap pendidikan sesuai umur;
+pilihan karier dan jabatan dibuka setelah cukup umur. Karier NPC anak dewasa dapat berlanjut
+ketika pemain mengambil alih karakter tersebut.
+
+Risiko kematian simulasi mulai berlaku setelah usia 75 dan dipengaruhi kesehatan. Saat
+karakter meninggal, seluruh anak yang masih hidup menjadi ahli waris dengan bagian sama
+atas saldo, nilai aset, usaha, dan kewajiban simulasi. Pemain memilih satu anak jika ada
+lebih dari satu; anak tunggal menjadi penerus otomatis. Riwayat dan bagian warisan saudara
+tetap dicatat. Jabatan politik, pemerintahan, ASN, dan militer milik orang tua tidak
+diwariskan. Pembagian ini adalah abstraksi permainan, bukan nasihat atau penetapan hukum.
+
+10. Batas prototipe pertama
+- Satu dashboard nasional.
+- Lima indikator inti.
+- Tiga keputusan yang dapat dipilih.
+- Tiga peristiwa awal.
+- Respons dari masyarakat dan parlemen.
+- Perubahan indikator setelah tindakan.
+- Tombol untuk melanjutkan satu bulan simulasi.
+
+11. Kriteria keberhasilan
+Prototipe dianggap berhasil jika pemain dapat membuat keputusan, melihat konsekuensinya,
+melanjutkan waktu, dan menemukan bahwa keadaan simulasi berubah secara konsisten.
+
+Catatan batas implementasi: sistem profesi, hubungan dengan atasan, risiko pemecatan, serta
+struktur internal fraksi/komisi masih disederhanakan dan belum dimodelkan secara menyeluruh.
+Bank peristiwa, peluang hubungan, kehamilan, perubahan NPC, dan konsekuensi adalah aturan
+simulasi prototipe; bukan prediksi sosial, hukum, medis, atau ekonomi.

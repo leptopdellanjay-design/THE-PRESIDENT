@@ -1,0 +1,48 @@
+THE PRESIDENT
+Indonesia Political & Government Simulator
+
+Buat game simulasi pemerintahan dan politik berjudul THE PRESIDENT dengan latar Indonesia.
+Pemain mengelola pemerintahan dalam sistem demokrasi konstitusional Indonesia. Presiden
+memimpin cabang eksekutif, tetapi tidak menguasai seluruh lembaga negara. Kekuasaan,
+kewenangan, dan mekanisme checks and balances harus digambarkan secara masuk akal.
+
+Pilar utama:
+- Sistem ketatanegaraan: Presiden/Wakil Presiden, kabinet, DPR, DPD, MPR, MA, MK,
+  KY, BPK, pemerintah daerah, dan lembaga independen.
+- Politik: partai, koalisi, oposisi, pemilu, kampanye, negosiasi, dukungan parlemen,
+  konflik kepentingan, dan dinamika kabinet.
+- Masyarakat: aspirasi, tuntutan warga, petisi, demonstrasi mahasiswa/buruh, kritik,
+  gerakan sosial, dan respons publik.
+- Ekonomi: APBN, pajak, belanja, utang, inflasi, pertumbuhan, pengangguran, kemiskinan,
+  investasi, perdagangan, subsidi, dan nilai tukar.
+- Kabinet: pengangkatan dan pemberhentian menteri, reshuffle, evaluasi kinerja,
+  kompetensi, reputasi, dan kepentingan politik.
+- Diplomasi: hubungan bilateral/multilateral, ASEAN, PBB, investasi, perdagangan,
+  perjanjian, kunjungan, dan krisis diplomatik.
+- Keamanan dan hukum: TNI, Polri, Kejaksaan, KPK, BIN, penegakan hukum, keamanan,
+  konflik sosial, bencana, dan ancaman nasional.
+- Waktu: hari, bulan, tahun, masa jabatan, pemilu, dan peristiwa berkala.
+- Berita: peristiwa simulasi dinamis yang dipengaruhi kondisi negara dan keputusan pemain.
+
+Persyaratan gameplay:
+- Setiap keputusan memiliki konsekuensi dan dapat memengaruhi indikator negara.
+- Berikan pilihan yang beragam, bukan satu jawaban benar.
+- Peristiwa harus konsisten dengan kondisi dan keputusan sebelumnya.
+- Simpan progres permainan.
+- Semua menu dan tombol harus memiliki fungsi.
+- Gunakan bahasa Indonesia.
+- Jangan membuat dashboard statis yang hanya tampak seperti game.
+- Gunakan data simulasi yang diberi label jelas sebagai data fiktif.
+- Bangun tanpa coding menggunakan kemampuan no-code yang tersedia.
+
+Gaya antarmuka:
+Dashboard strategi pemerintahan modern, dark editorial, profesional, peta Indonesia,
+statistik nasional, grafik ekonomi, berita, kementerian, parlemen, masyarakat, dan diplomasi.
+
+Slogan:
+One Nation. Thousands of Decisions. Your Legacy.
+
+Tahap pertama yang harus dibuat:
+Buat prototipe yang bisa dimainkan dengan satu putaran simulasi: dashboard nasional,
+panel keputusan presiden, berita/peristiwa, respons lembaga dan masyarakat, perubahan
+indikator, serta tombol lanjutkan waktu. Jangan membangun semua fitur sekaligus.
