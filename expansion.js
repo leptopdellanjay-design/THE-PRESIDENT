@@ -1053,6 +1053,10 @@
   function renderSettings() {
     return `<div class="life-panel"><div class="life-panel-heading"><div><span class="eyebrow">PENGATURAN &amp; PENYIMPANAN</span><h3>Progres di perangkat ini</h3></div><span class="sim-badge">LOKAL</span></div>
       <p class="life-intro">Permainan berjalan tanpa server. Data profil, keluarga, aset, keputusan, dan riwayat disimpan di penyimpanan lokal browser ini.</p>
+      <section class="pwa-settings-card" aria-label="Status aplikasi">
+        <div><span class="eyebrow">APLIKASI PERANGKAT</span><strong id="pwaStatusText">Memeriksa status...</strong><small id="pwaStatusDetail">Pemeriksaan dukungan instalasi dan jaringan.</small></div>
+        <button class="life-primary" type="button" data-pwa-install hidden>Pasang aplikasi <span>→</span></button>
+      </section>
       <div class="study-actions"><button class="life-primary" type="button" data-settings-save>Simpan progres <span>→</span></button><button class="life-secondary" type="button" data-settings-reset>Mulai permainan baru</button></div>
       <div class="life-inline-note">Mulai permainan baru akan menghapus simpanan lokal saat ini setelah konfirmasi. Buat salinan simpanan jika ingin menyimpan progres.</div>
       <p class="life-footnote">Semua angka karakter, karier, keluarga, dan ekonomi adalah simulasi fiktif.</p>
@@ -2324,6 +2328,7 @@
     if(event.target.closest("[data-time-advance]")) { document.getElementById("advanceTime").click();return; }
     if(event.target.closest("[data-settings-save]")) { document.getElementById("saveButton").click();return; }
     if(event.target.closest("[data-settings-reset]")) { document.getElementById("resetButton").click();return; }
+    if(event.target.closest("[data-pwa-install]")) { document.getElementById("installAppButton").click();return; }
     const track=event.target.closest("[data-track]");
     if(track){
       const life=ensureLife();

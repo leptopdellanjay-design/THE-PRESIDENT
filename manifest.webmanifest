@@ -1,0 +1,20 @@
+{
+  "name": "THE PRESIDENT",
+  "short_name": "The President",
+  "description": "Simulasi kehidupan, karier, keluarga, dan pemerintahan Indonesia.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef1ed",
+  "theme_color": "#b9343a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

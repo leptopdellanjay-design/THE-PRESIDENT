@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b9343a">
+  <meta name="description" content="Simulasi kehidupan, karier, keluarga, dan pemerintahan Indonesia.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="THE PRESIDENT">
   <title>THE PRESIDENT</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -165,6 +173,9 @@
           <h1 id="pageTitle">Beranda</h1>
         </div>
         <div class="topbar-actions">
+          <button class="install-button" id="installAppButton" type="button" hidden>
+            Pasang aplikasi
+          </button>
           <div class="date-block">
             <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>
             <div><small>Waktu simulasi</small><strong id="gameDate">APRIL 2027</strong></div>
@@ -355,5 +366,6 @@
   <script src="script.js"></script>
   <script src="expansion.js"></script>
   <script src="event-engine.js"></script>
+  <script src="pwa.js"></script>
 </body>
 </html>
